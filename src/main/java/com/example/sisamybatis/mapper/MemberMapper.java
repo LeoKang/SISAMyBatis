@@ -2,10 +2,14 @@ package com.example.sisamybatis.mapper;
 
 import com.example.sisamybatis.model.Member;
 import org.apache.ibatis.annotations.Mapper;
+import org.apache.ibatis.annotations.Param;
 
 import java.util.List;
+import java.util.Optional;
 
 @Mapper
 public interface MemberMapper {
     List<Member> selectAll();
+
+    Optional<Member> selectById(@Param("id") Long id);
 }

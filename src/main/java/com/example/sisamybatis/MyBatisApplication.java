@@ -17,5 +17,6 @@ public class MyBatisApplication implements ApplicationRunner {
     @Override
     public void run(ApplicationArguments args) throws Exception {
         log.info("{}", memberMapper.selectAll());
+        log.info("{}", memberMapper.selectById(2L));
     }
 }
