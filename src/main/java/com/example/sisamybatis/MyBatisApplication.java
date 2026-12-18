@@ -42,5 +42,8 @@ public class MyBatisApplication implements ApplicationRunner {
                 .build();
         log.info("{}", memberMapper.update(member2));
         log.info("{}", memberMapper.selectAll());
+
+        log.info("{}", memberMapper.deleteById(2L));
+        log.info("{}", memberMapper.selectAll());
     }
 }

@@ -31,4 +31,8 @@
         SET name=#{member.name}, email=#{member.email}, age=#{member.age}
         WHERE id=#{member.id}
     </update>
+
+    <delete id="deleteById">
+        DELETE FROM member WHERE id=#{id}
+    </delete>
 </mapper>
