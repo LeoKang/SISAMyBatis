@@ -1,0 +1,1 @@
+INSERT INTO member(name, email, age) VALUES('윤서준','SeojunYoon@hanbit.co.kr', 10);
