@@ -9,7 +9,6 @@
             resultType="com.example.sisamybatis.model.Member">
         SELECT * FROM member
     </select>
-
     <select id="selectById">
         SELECT * FROM member WHERE id=#{id}
     </select>
