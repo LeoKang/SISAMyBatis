@@ -16,4 +16,6 @@ public interface MemberMapper {
     Optional<Member> selectByEmail(@Param("email") String email);
 
     List<Member> selectAllOrderByAgeAsc();
+
+    List<Member> selectAllOrderBy(@Param("order") String order, @Param("dir") String dir);
 }

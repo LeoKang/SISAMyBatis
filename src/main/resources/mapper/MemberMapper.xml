@@ -18,5 +18,8 @@
     <select id="selectAllOrderByAgeAsc">
         SELECT * FROM member ORDER BY age ASC
     </select>
+    <select id="selectAllOrderBy">
+        SELECT * FROM member ORDER BY ${order} ${dir}
+    </select>
 
 </mapper>
