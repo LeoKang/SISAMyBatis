@@ -22,4 +22,7 @@
         SELECT * FROM member ORDER BY ${order} ${dir}
     </select>
 
+    <insert id="insert" useGeneratedKeys="true" keyProperty="member.id" keyColumn="id">
+        INSERT INTO member(name, email, age) VALUES(#{member.name}, #{member.email}, #{member.age})
+    </insert>
 </mapper>

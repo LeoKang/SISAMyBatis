@@ -18,4 +18,16 @@ public interface MemberMapper {
     List<Member> selectAllOrderByAgeAsc();
 
     List<Member> selectAllOrderBy(@Param("order") String order, @Param("dir") String dir);
+
+    int selectAllCount();
+
+    int insert(@Param("member") Member member);
+
+    int update(@Param("member") Member member);
+
+    int delete(@Param("member") Member member);
+
+    int deleteById(@Param("id") Long id);
+
+    int deleteAll();
 }

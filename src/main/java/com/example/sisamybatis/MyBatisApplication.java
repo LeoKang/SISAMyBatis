@@ -1,6 +1,7 @@
 package com.example.sisamybatis;
 
 import com.example.sisamybatis.mapper.MemberMapper;
+import com.example.sisamybatis.model.Member;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.ApplicationArguments;
@@ -20,6 +21,14 @@ public class MyBatisApplication implements ApplicationRunner {
 //        log.info("{}", memberMapper.selectById(2L));
 //        log.info("{}", memberMapper.selectByEmail("MiyeongKong@hanbit.co.kr"));
 //        log.info("{}", memberMapper.selectAllOrderByAgeAsc());
-        log.info("{}", memberMapper.selectAllOrderBy("name", "desc"));
+//        log.info("{}", memberMapper.selectAllOrderBy("name", "desc"));
+
+        Member member = Member.builder()
+                .name("정혁")
+                .email("HyeokJung@hanbit.co.kr")
+                .age(10)
+                .build();
+        log.info("{}", memberMapper.insert(member));
+        log.info("{}", memberMapper.selectAll());
     }
 }
