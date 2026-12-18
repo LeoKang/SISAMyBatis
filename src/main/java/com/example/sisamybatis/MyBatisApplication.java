@@ -23,12 +23,24 @@ public class MyBatisApplication implements ApplicationRunner {
 //        log.info("{}", memberMapper.selectAllOrderByAgeAsc());
 //        log.info("{}", memberMapper.selectAllOrderBy("name", "desc"));
 
-        Member member = Member.builder()
-                .name("정혁")
-                .email("HyeokJung@hanbit.co.kr")
-                .age(10)
+        // insert
+//        Member member = Member.builder()
+//                .name("정혁")
+//                .email("HyeokJung@hanbit.co.kr")
+//                .age(10)
+//                .build();
+//        log.info("{}", memberMapper.insert(member));
+//        log.info("{}", memberMapper.selectAll());
+
+        // update
+        log.info("{}", memberMapper.selectAll());
+        Member member2 = Member.builder()
+                .id(1L)
+                .name("윤서준")
+                .email("YSJ@hanbit.co.kr")
+                .age(22)
                 .build();
-        log.info("{}", memberMapper.insert(member));
+        log.info("{}", memberMapper.update(member2));
         log.info("{}", memberMapper.selectAll());
     }
 }

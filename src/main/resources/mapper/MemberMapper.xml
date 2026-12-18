@@ -25,4 +25,10 @@
     <insert id="insert" useGeneratedKeys="true" keyProperty="member.id" keyColumn="id">
         INSERT INTO member(name, email, age) VALUES(#{member.name}, #{member.email}, #{member.age})
     </insert>
+
+    <update id="update">
+        UPDATE member
+        SET name=#{member.name}, email=#{member.email}, age=#{member.age}
+        WHERE id=#{member.id}
+    </update>
 </mapper>
