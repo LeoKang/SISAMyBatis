@@ -18,5 +18,6 @@ public class MyBatisApplication implements ApplicationRunner {
     public void run(ApplicationArguments args) throws Exception {
         log.info("{}", memberMapper.selectAll());
         log.info("{}", memberMapper.selectById(2L));
+        log.info("{}", memberMapper.selectByEmail("MiyeongKong@hanbit.co.kr"));
     }
 }

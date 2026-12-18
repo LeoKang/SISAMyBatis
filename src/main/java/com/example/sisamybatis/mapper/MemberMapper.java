@@ -12,4 +12,6 @@ public interface MemberMapper {
     List<Member> selectAll();
 
     Optional<Member> selectById(@Param("id") Long id);
+
+    Optional<Member> selectByEmail(@Param("email") String email);
 }

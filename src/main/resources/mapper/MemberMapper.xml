@@ -12,5 +12,8 @@
     <select id="selectById">
         SELECT * FROM member WHERE id=#{id}
     </select>
+    <select id="selectByEmail">
+        SELECT * FROM member WHERE email=#{email}
+    </select>
 
 </mapper>
