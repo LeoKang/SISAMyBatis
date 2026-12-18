@@ -15,5 +15,8 @@
     <select id="selectByEmail">
         SELECT * FROM member WHERE email=#{email}
     </select>
+    <select id="selectAllOrderByAgeAsc">
+        SELECT * FROM member ORDER BY age ASC
+    </select>
 
 </mapper>

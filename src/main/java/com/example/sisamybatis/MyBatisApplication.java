@@ -19,5 +19,6 @@ public class MyBatisApplication implements ApplicationRunner {
         log.info("{}", memberMapper.selectAll());
         log.info("{}", memberMapper.selectById(2L));
         log.info("{}", memberMapper.selectByEmail("MiyeongKong@hanbit.co.kr"));
+        log.info("{}", memberMapper.selectAllOrderByAgeAsc());
     }
 }
